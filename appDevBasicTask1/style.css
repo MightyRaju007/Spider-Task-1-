@@ -1,0 +1,113 @@
+body{
+	background-image: url("background.png");
+}
+.heading_main{
+	text-align: center;
+	margin-top: 3vw;
+}
+
+.container{
+	margin-top: 10vw;
+	display: flex;
+	gap: 10px;
+}
+
+.prompt{
+	margin-top: 7vw;
+	font-size: 1.25vw;
+	text-align: center;
+}
+
+.userSide{
+	height: 560px;
+        width: 1000px;
+	border-width: 3px;
+	border-style: solid;
+	border-color: black;
+	background-image: url("user_background.png");
+}
+
+.botSide{
+	height: 560px;
+	width: 1000px;
+        border-width: 3px;
+        border-style: solid;
+        border-color: black ;
+	background-image: url("bot_background.png");
+}
+
+.heading{
+	text-align: center;
+}
+
+
+.result{
+	display:none
+}
+
+.submit{
+	width: 200px;
+        height: 30px;
+        margin-left: 18vw;	
+}
+.input_box{
+	width: 200px;
+	height: 30px;
+	margin-left: 18vw;
+}
+
+.result_container{
+	margin-left: 737px;
+	display: flex;
+	gap: 50px;
+}
+
+.mystery{
+	margin-top: 6vw;
+	text-align: center;
+	font-size: 6vw;
+}
+
+.mega_container{
+	margin-top: 12vw;
+	border-width: 3px;
+        border-style: solid;
+        border-color: black ;
+	background-image: url("result_background.png");
+}
+
+.spiderNumber{
+	text-align: center;
+}
+
+.winner{
+	text-align: center;
+}
+
+.user_display{
+	text-align: center;
+	font-size: 1.3vw;
+	background-color: green;
+}
+
+.bot_display{
+        text-align: center;
+        font-size: 1.3vw;
+        background-color: red;
+}
+
+.spider_display{
+	display: inline-block;
+        margin-left: 45.5vw;
+        font-size: 1.3vw;
+	padding: 0.15vw 3vw;
+        background-color: blue;
+}
+
+.winner_display{
+	display: inline-block;
+        margin-left: 44.8vw;
+        font-size: 1.3vw;
+	padding: 0.15vw 3vw;
+        background-color: yellow;
+}

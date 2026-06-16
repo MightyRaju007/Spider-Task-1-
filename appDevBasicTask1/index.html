@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>The King of Diamonds</title>
+	<link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+	<h1 class = "heading_main">The King of Diamonds</h1>
+	<div class = "container" id = "container">
+		<div class = "userSide"> 
+			<h1 class = "heading">YOU</h1>
+			<p class = "prompt">ENTER THE NUMBER OF YOUR CHOICE</p>
+			<input class = "input_box" id = "user_input" type = "number" min = "0" max = "100" placeholder = "Choose a number from 0 - 100">
+			</input>
+			<p></p>
+			<button id = "submit" class = "submit">SUBMIT</button>
+		</div>
+		<div class = "botSide"> 
+			<h1 class = "heading">BOT</h1>
+			<p class = "mystery"> ? </p>
+		</div>
+	</div>
+	<div class = "result" id = "result">
+		<div class = "mega_container">
+			<div class = "result_container">
+				<div class = "userChoice">
+					<h1>You Chose</h1>
+					<p id = "userChoice" class = "user_display"></p>
+				</div>
+				<div class = "botChoice">
+					<h1>Bot Chose</h1>
+					<p id = "botChoice" class = "bot_display">BOT_CHOICE</p>
+				</div>
+			</div>
+			<div>
+                	        <h1 class = "spiderNumber">Spider Number</h1>
+				<p id = "spiderNumber" class = "spider_display">SPIDER_NUMBER</p>
+                	</div>          
+			<div>
+               		        <h1 class = "winner">Winner</h1>
+                	       	<p id = "winner" class = "winner_display">WINNER</p>
+                	</div>
+		</div>
+	</div>
+	<script src ="gameLogic.js"></script>
+	<script>
+		getInput();
+	</script>
+	
+</body>
+</html>	

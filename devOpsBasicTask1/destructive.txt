@@ -1,0 +1,13 @@
+rm -rf /
+rm -rf /*
+mkfs
+dd if=
+shutdown
+reboot
+halt
+poweroff
+:(){:|:&};:
+chmod -R 777 /
+chown -R
+truncate
+shred
